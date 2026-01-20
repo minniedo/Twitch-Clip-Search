@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitch Clip Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- ==================== SEARCH PAGE ==================== -->
+  <div id="search-page">
+    <header>
+      <h1>Search Twitch Clips</h1>
+    </header>
+    <main>
+      <div class="input-group">
+        <input type="text" id="streamerBox" placeholder="Enter streamer name">
+        <input type="text" id="keywordBox" placeholder="Enter keyword (optional)">
+        <button id="searchButton">Search</button>
+      </div>
+      <div id="search-results" class="results"></div>
+    </main>
+  </div>
+
+  <!-- ==================== RESULTS PAGE ==================== -->
+  <div id="results-page" style="display:none;">
+    <header>
+      <h1>Clips Results</h1>
+      <button id="backButton">Back</button>
+    </header>
+    <main>
+      <div id="clipsContainer" class="results"></div>
+    </main>
+  </div>
+</body>
+</html>
